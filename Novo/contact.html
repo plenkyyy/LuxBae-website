@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dobrodošli u LuxBae, vaš omiljeni caffe bar.">
+  <meta name="keywords" content="kafić, kava, milkshake,luksuz, roboti">
+  <script src="https://kit.fontawesome.com/f2e623bb10.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" media="screen and (max-width: 768px)" href="mobile.css">
+  <title>LuxBae | Kontakt</title>
+</head>
+<body>
+  <header>
+    <nav id="navbar">
+      <div class="container">
+        <h1 class="logo"><a href="main.html">LuxBae</a></h1>
+        <ul>
+          <li><a href="main.html">Naslovnica</a></li>
+          <li><a href="about.html">O nama</a></li>
+          <li><a class="current" href="contact.html">Kontakt</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <div class="map-container">
+  <iframe src="https://www.google.com/maps/embed?pb=!3m2!1shr!2shr!4v1718287280792!5m2!1shr!2shr!6m8!1m7!1stI6XjG5m6DwlefPWYg7vgQ!2m2!1d45.33289866833096!2d17.67784621103594!3f288.0186529413291!4f-4.362206015555429!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+  <section id="contact-form">
+    <div class="container">
+      <br>
+      <h1 class="l-heading"><span class="text-primary">Kontaktirajte </span>nas</h1>
+      <p>Ukoliko imate nekakav upit ili komentar, molimo Vas da popunite ovu formu ispod.</p>
+      <form action="process.php">
+        <div class="form-group">
+          <label for="name">Ime i prezime</label>
+          <input type="text" name="name" id="name">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email">
+        </div>
+        <div class="form-group">
+          <label for="message">Komentar</label>
+          <textarea type="message" name="message" id="message"></textarea>
+        </div>
+        <button type="submit" class="btn">Pošalji</button>
+      </form>
+    </div>
+  </section>
+  <br>
+  <section id="contact-info" class="bg-dark">
+    <div class="container">
+      <div class="box">
+        <i class="fas fa-hotel fa-3x"></i>
+        <h3>Lokacija</h3>
+        <p>1. Trg Svete Terezije u Požegi
+            34000 POŽEGA
+        </p>
+      </div>
+      <div class="box">
+        <i class="fas fa-phone fa-3x"></i>
+        <h3>Broj mobitela</h3>
+        <p>(+385) 097 700 7000</p></div>
+      <div class="box">
+        <i class="fas fa-envelope fa-3x"></i>
+        <h3>E-mail </h3>
+        <p>luxbae@luxbae.com</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="main-footer">
+    <p>LuxBae &copy; 2024, All Rights Reserved</p>
+  </footer>
+</body>
+</html>
